@@ -78,6 +78,7 @@ Istilah | Terjemahan
 *override* | menimpa
 *parse. parser. parsing* | urai. pengurai. mengurai.
 *pass. passing. passed.* | langkah. melewatkan. diteruskan, dikirimkan.
+*patch. patched.* | tambal, tempel. ditambal.
 *path* | jalur
 *pickle* | *pickle*, acar, asinan, yang diawetkan
 *placeholder* | *placeholder*, penampung
