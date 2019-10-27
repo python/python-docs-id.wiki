@@ -47,7 +47,7 @@ Istilah | Terjemahan
 *fancy* | ajaib
 *file* | berkas
 *form* | bentuk, formulir
-*flag. flagged. | penanda. ditandai.
+*flag*. *flagged*. | penanda. ditandai.
 *floating point* | pecahan
 *fraction* | pecahan
 *framework* | kerangka, kerangka kerja
