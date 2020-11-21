@@ -40,6 +40,7 @@ Istilah | Terjemahan
 *enclosing* | lampiran
 *encoding* | penyandian, *encoding*
 *escape* | memisahkan
+*escape character* | karakter *escape*
 *etc.* | dll.
 *exception* | pengecualian
 *fall back* | beralih
@@ -49,19 +50,24 @@ Istilah | Terjemahan
 *form* | bentuk, formulir
 *flag*. *flagged*. | penanda. ditandai.
 *floating point* | pecahan
+*floor division* | *floor division*
 *fraction* | pecahan
 *framework* | kerangka, kerangka kerja
+*garbage collection/collector* | pengumpulan/pengumpul sampah
 *generator* | pembangkit
 *header* | tajuk
 *handling. handler.* | penanganan. penangan.
 *hierarchy* | hierarki
+*identifier* | pengenal
+*immutable* | kekal, tidak dapat berubah
 *indentation* | indentasi
 *inheritance* | pewarisan
+*instance* | *instance*
 *instead* | alih-alih, dibandingkan (dengan)
 *interpreter* | *interpreter*
 *invocation* | seruan, pemanggilan
 *iterator* | *iterator*
-*iterables* | *iterables*
+*iterable* | *iterable*
 *key* | kunci, utama
 *keyword* | kata kunci
 *layout* | tata letak
@@ -71,11 +77,14 @@ Istilah | Terjemahan
 *lossless* | berkurang
 *maintain* | merawat, mempertahankan
 *mangling* | *mangling*
+*mutable* | dapat berubah
 *n/a* | t/a
 *namespace* | *namespace*, ruang-nama
+*nested* | bersarang
 *null* | *null*
 *ordering* | pengurutan, penyusunan
 *override* | menimpa
+*parantheses* | tanda kurung
 *parse. parser. parsing* | urai. pengurai. mengurai.
 *pass. passing. passed.* | langkah. melewatkan. diteruskan, dikirimkan.
 *patch. patched.* | tambal, tempel. ditambal.
@@ -91,16 +100,21 @@ Istilah | Terjemahan
 *rather* | alih-alih, dan bukan (dengan)
 *reliable* | andal
 *repository* | repositori
+*returns* | mengembalikan
 *round* | pembulatan
 *run* | operasikan
 *runtime* | *runtime*
 *scope* | lingkup, cakupan
 *signature* | *signature*, pengenal, tanda tangan
 *site-packages* | *site-packages*
+*shorthand* | singkatan
 *slice* | iris, irisan
 *snippet* | cuplikan
 *socket* | soket
+*source code* | kode sumber
 *stack trace* | tumpukan jejak
+*standard collection* | koleksi standar
+*standard library* | pustaka standar
 *startup* | permulaan
 *state* | kondisi, status
 *stream* | aliran, *stream*
@@ -113,3 +127,4 @@ Istilah | Terjemahan
 *twist* | *twist*
 *upload* | unggah
 *vulnerable* | rentan
+*yield* | *yield*, menghasilkan
