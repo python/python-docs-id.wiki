@@ -19,6 +19,7 @@ Istilah | Terjemahan
 *built-in* | bawaan
 *cache* | *cache*
 *changelog* | catatan perubahan
+*chapter* | bab
 *codec* | *codec*
 *compiler* | *compiler*
 *concatenation. concatenated.* | perangkaian, penggabungan. digabungkan.
@@ -39,6 +40,7 @@ Istilah | Terjemahan
 *emitting* | mengirimkan
 *enclosing* | lampiran
 *encoding* | penyandian, *encoding*
+*error* | kesalahan
 *escape* | memisahkan
 *escape character* | karakter *escape*
 *etc.* | dll.
@@ -55,6 +57,7 @@ Istilah | Terjemahan
 *framework* | kerangka, kerangka kerja
 *garbage collection/collector* | pengumpulan/pengumpul sampah
 *generator* | pembangkit
+*grammar* | tata bahasa
 *header* | tajuk
 *handling. handler.* | penanganan. penangan.
 *hierarchy* | hierarki
@@ -77,11 +80,13 @@ Istilah | Terjemahan
 *lossless* | berkurang
 *maintain* | merawat, mempertahankan
 *mangling* | *mangling*
+*match* | mencocokkan, memasangkan
 *mutable* | dapat berubah
 *n/a* | t/a
 *namespace* | *namespace*, ruang-nama
 *nested* | bersarang
 *null* | *null*
+*omits* | menghilangkan
 *ordering* | pengurutan, penyusunan
 *override* | menimpa
 *parantheses* | tanda kurung
