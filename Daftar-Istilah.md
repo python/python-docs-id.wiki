@@ -5,6 +5,7 @@ Jangan ragu untuk memberi masukan.
 
 Istilah | Terjemahan
 --- | ---
+*addition. in addition.* | tambahan. sebagai tambahan.
 *appetite* | selera
 *approximation* | pendekatan, perkiraan
 *arbitrary. arbitrarily.* | semena-mena, bergantian, berubah-ubah, acak. secara semena-mena.
@@ -33,6 +34,7 @@ Istilah | Terjemahan
 *deprecated* | usang
 *dictionary* | *dictionary*
 *directive* | petunjuk, pengarahan
+*documentation* | dokumentasi
 *docstring* | *docstring*, String Dokumentasi
 *download* | unduh
 *e.g.* | mis.
@@ -110,6 +112,7 @@ Istilah | Terjemahan
 *run* | operasikan
 *runtime* | *runtime*
 *scope* | lingkup, cakupan
+*section* | bagian
 *signature* | *signature*, pengenal, tanda tangan
 *site-packages* | *site-packages*
 *shorthand* | singkatan
